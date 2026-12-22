@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   // yang punya `export const title` sendiri.
   title: {
     default:
-      "FolderToMarkdownV2 — Konverter Folder ke Markdown Online Gratis",
+      "FolderToMarkdownV2 | MHZN | Free Online Folder to Markdown Converter",
     template: "%s | FolderToMarkdownV2",
   },
 

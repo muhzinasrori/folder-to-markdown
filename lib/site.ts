@@ -20,28 +20,41 @@ export const siteConfig = {
   // Deskripsi utama — usahakan <= 160 karakter biar tidak
   // terpotong "..." di hasil pencarian Google.
   description:
-    "Ubah struktur folder & kode project jadi satu file Markdown dalam sekali klik. Gratis, tanpa upload — semua proses berjalan langsung di browser kamu.",
+    "Convert yout project folder structures & code into a single Markdown document in one click. Free!",
 
   // Kata kunci target. Catatan jujur: Google mengabaikan meta
   // keywords, TAPI ini tetap berguna untuk Bing & sebagai
   // panduan konsistensi kata kunci di title/description/konten.
   keywords: [
+    // Core English Keywords (Global)
     "folder to markdown",
-    "konverter folder ke markdown",
     "convert folder to markdown",
-    "folder to md",
+    "folder to md converter",
     "repo to markdown",
     "codebase to markdown",
+    "repository to markdown online",
+    "directory to markdown generator",
+    "local folder code extractor",
+    "ascii tree folder generator",
+
+    // AI & LLM Context Keywords (High Intent)
+    "markdown for AI LLM",
+    "codebase to markdown for chatgpt",
+    "convert repo to claude context",
+    "source code bundler for ai",
+    "feed project to llm",
+
+    // Indonesian Keywords (Local SEO)
+    "konverter folder ke markdown",
     "kode ke markdown",
     "generator markdown online",
     "dokumentasi kode otomatis",
     "ekstrak kode project",
-    "markdown untuk AI LLM",
-    "project bundler markdown",
+    "project bundler markdown"
   ],
 
   // Ganti dengan nama/handle kamu kalau mau (opsional).
-  author: "FolderToMarkdownV2",
+  author: "Muhzinul Asrori",
 
-  locale: "id_ID",
+  locale: "en_US",
 } as const;
