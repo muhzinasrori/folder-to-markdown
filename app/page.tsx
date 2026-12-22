@@ -894,8 +894,10 @@ export default function GitHubFolderConverter() {
 
       try {
         const text = await file.text();
+        const lineCount = text === "" ? 0 : text.split(/\r\n|\r|\n/).length;
+
         markdownContent += `## 📄 File: ${filePath}\n`;
-        markdownContent += `**Path:** \`${filePath}\` | **Ukuran:** ${(file.size / 1024).toFixed(2)} KB\n\n`;
+        markdownContent += `**Path:** \`${filePath}\` | **Ukuran:** ${(file.size / 1024).toFixed(2)} KB | ${lineCount} lines\n\n`;
         const maxBackticks = (text.match(/`+/g) ?? []).reduce(
           (max, run) => Math.max(max, run.length),
           0
